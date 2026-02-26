@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Cafe Sunadra – Durgapur's ultimate anime-themed café. Where anime battles meet coffee & vibes. Book a table today.">
+  <meta name="keywords" content="anime cafe durgapur, cafe sunadra, anime themed restaurant, shonen cafe west bengal">
+  <title>Cafe Sunadra | Durgapur's Anime Haven</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;600;700&family=Noto+Sans+JP:wght@300;400;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== SCROLL PROGRESS BAR ===== -->
+  <div id="scroll-progress-bar"></div>
+
+  <!-- ===== MUSIC TOGGLE ===== -->
+  <button id="music-toggle" aria-label="Toggle Background Music" title="Toggle anime music">
+    <span class="music-icon">🎵</span>
+    <span class="music-label">MUSIC</span>
+  </button>
+
+  <!-- ===== PRELOADER ===== -->
+  <div id="preloader">
+    <div class="preloader-inner">
+      <div class="energy-ring ring-1"></div>
+      <div class="energy-ring ring-2"></div>
+      <div class="energy-ring ring-3"></div>
+      <div class="preloader-logo">
+        <span class="kanji">神</span>
+        <span class="cafe-name">CAFE SUNADRA</span>
+      </div>
+      <div class="preloader-bar-wrap">
+        <div class="preloader-bar"></div>
+      </div>
+      <p class="preloader-text">POWERING UP...</p>
+    </div>
+  </div>
+
+  <!-- ===== CUSTOM CURSOR ===== -->
+  <div id="cursor-outer"></div>
+  <div id="cursor-inner"></div>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-kanji">神</span>
+        <span class="logo-text">CAFE <span class="logo-accent">SUNADRA</span></span>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#hero" class="nav-link active" data-section="hero">Home</a></li>
+        <li><a href="#characters" class="nav-link" data-section="characters">Characters</a></li>
+        <li><a href="#menu" class="nav-link" data-section="menu">Menu</a></li>
+        <li><a href="#datezone" class="nav-link" data-section="datezone">Date Zone</a></li>
+        <li><a href="#location" class="nav-link" data-section="location">Location</a></li>
+        <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section id="hero">
+    <canvas id="hero-canvas"></canvas>
+
+    <!-- Particle field -->
+    <div class="hero-particles" id="hero-particles"></div>
+
+    <!-- Parallax layers -->
+    <div class="parallax-layer layer-deep" id="layer-deep">
+      <div class="energy-burst burst-1"></div>
+      <div class="energy-burst burst-2"></div>
+      <div class="energy-burst burst-3"></div>
+      <div class="energy-burst burst-4"></div>
+    </div>
+
+    <!-- Character silhouettes (pure CSS) -->
+    <div class="hero-characters" id="hero-characters">
+      <div class="char-silhouette char-luffy" data-speed="0.3"></div>
+      <div class="char-silhouette char-goku" data-speed="0.2"></div>
+      <div class="char-silhouette char-naruto" data-speed="0.4"></div>
+      <div class="char-silhouette char-ichigo" data-speed="0.25"></div>
+    </div>
+
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content" id="hero-content">
+      <div class="hero-badge">🔥 DURGAPUR'S #1 ANIME CAFÉ</div>
+      <h1 class="hero-title">
+        <span class="title-line title-line-1">UNLEASH YOUR</span>
+        <span class="title-line title-line-2">INNER <span class="title-glow">SHONEN</span></span>
+        <span class="title-line title-line-3">AT CAFE SUNADRA</span>
+      </h1>
+      <p class="hero-sub">Where Anime Battles Meet Coffee &amp; Vibes</p>
+      <div class="hero-btns">
+        <a href="#menu" class="btn btn-primary">
+          <span>View Menu</span>
+          <div class="btn-glow"></div>
+        </a>
+        <a href="#contact" class="btn btn-secondary">
+          <span>Book a Table</span>
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">16+</span><span class="stat-label">Power-Up Drinks</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">4</span><span class="stat-label">Anime Zones</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">11AM</span><span class="stat-label">to 10PM Daily</span></div>
+      </div>
+    </div>
+
+    <div class="scroll-indicator">
+      <span>SCROLL</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===== CHARACTER PARALLAX SECTIONS ===== -->
+  <section id="characters">
+
+    <!-- LUFFY SECTION -->
+    <div class="char-section char-luffy-section" id="luffy-section">
+      <div class="char-bg-art luffy-art"></div>
+      <div class="aura-field luffy-aura"></div>
+      <div class="char-content reveal-left">
+        <div class="char-symbol">⚓</div>
+        <div class="char-tag">THE PIRATE KING ZONE</div>
+        <h2 class="char-heading">Train Like a Saiyan,<br><span class="highlight-orange">Chill Like a Pirate</span></h2>
+        <p class="char-desc">Kick back in our Luffy-themed lounge. Stretch out, fuel up on our Gear 5 Energy Shake, and laugh with your crew. No rules. Just vibes.</p>
+        <div class="char-drinks">
+          <span class="drink-tag">🍹 Gear 5 Energy Shake – ₹189</span>
+          <span class="drink-tag">🍔 Pirate King Burger – ₹249</span>
+        </div>
+      </div>
+      <div class="char-visual luffy-visual">
+        <div class="power-circle"></div>
+        <svg class="char-svg" viewBox="0 0 300 400" xmlns="http://www.w3.org/2000/svg" aria-label="Pirate themed decoration">
+          <defs>
+            <radialGradient id="luffyGrad" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#ff6b00" stop-opacity="0.9"/>
+              <stop offset="100%" stop-color="#ff0000" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <ellipse cx="150" cy="200" rx="130" ry="160" fill="url(#luffyGrad)"/>
+          <circle cx="150" cy="100" r="60" fill="none" stroke="#ff6b00" stroke-width="2" opacity="0.6"/>
+          <circle cx="150" cy="100" r="80" fill="none" stroke="#ff6b00" stroke-width="1" opacity="0.3"/>
+          <!-- Straw hat shape -->
+          <ellipse cx="150" cy="70" rx="90" ry="15" fill="#e8a020" opacity="0.8"/>
+          <path d="M80 70 Q150 20 220 70" fill="#d4882a" opacity="0.9"/>
+          <!-- Body silhouette -->
+          <path d="M130 130 Q100 180 95 280 L205 280 Q200 180 170 130 Z" fill="#cc3300" opacity="0.7"/>
+          <text x="150" y="350" text-anchor="middle" fill="#ff6b00" font-size="28" font-family="Bebas Neue" opacity="0.8">GOMU GOMU!</text>
+        </svg>
+      </div>
+    </div>
+
+    <!-- GOKU SECTION -->
+    <div class="char-section char-goku-section" id="goku-section">
+      <div class="char-bg-art goku-art"></div>
+      <div class="aura-field goku-aura"></div>
+      <div class="char-visual goku-visual">
+        <div class="power-circle goku-circle"></div>
+        <svg class="char-svg" viewBox="0 0 300 400" xmlns="http://www.w3.org/2000/svg" aria-label="Saiyan themed decoration">
+          <defs>
+            <radialGradient id="gokuGrad" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#00bfff" stop-opacity="0.9"/>
+              <stop offset="100%" stop-color="#0000ff" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <ellipse cx="150" cy="200" rx="130" ry="160" fill="url(#gokuGrad)"/>
+          <!-- Ki blast rings -->
+          <circle cx="150" cy="150" r="50" fill="none" stroke="#00ffff" stroke-width="3" opacity="0.7"/>
+          <circle cx="150" cy="150" r="70" fill="none" stroke="#0080ff" stroke-width="2" opacity="0.5"/>
+          <circle cx="150" cy="150" r="90" fill="none" stroke="#0040ff" stroke-width="1" opacity="0.3"/>
+          <!-- Body -->
+          <path d="M125 120 Q90 170 85 270 L215 270 Q210 170 175 120 Z" fill="#0000cc" opacity="0.7"/>
+          <!-- Spiky hair -->
+          <path d="M110 120 L95 60 L120 100 L130 50 L145 95 L155 45 L165 95 L180 50 L190 100 L205 60 L190 120Z" fill="#1a1a2e" opacity="0.9"/>
+          <text x="150" y="350" text-anchor="middle" fill="#00bfff" font-size="22" font-family="Bebas Neue" opacity="0.8">KAMEHAMEHA!</text>
+        </svg>
+      </div>
+      <div class="char-content reveal-right">
+        <div class="char-symbol">⚡</div>
+        <div class="char-tag">THE SAIYAN POWER ZONE</div>
+        <h2 class="char-heading">Power Up With<br><span class="highlight-blue">Every Sip</span></h2>
+        <p class="char-desc">Feel the Super Saiyan surge. Our Kamehameha Blue Mojito hits different when you're surrounded by 9000+ power levels of ambiance.</p>
+        <div class="char-drinks">
+          <span class="drink-tag">💙 Kamehameha Blue Mojito – ₹159</span>
+          <span class="drink-tag">🍽️ Saiyan Protein Platter – ₹299</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- NARUTO SECTION -->
+    <div class="char-section char-naruto-section" id="naruto-section">
+      <div class="char-bg-art naruto-art"></div>
+      <div class="aura-field naruto-aura"></div>
+      <div class="char-content reveal-left">
+        <div class="char-symbol">🌀</div>
+        <div class="char-tag">THE NINJA VILLAGE ZONE</div>
+        <h2 class="char-heading">Believe It –<br><span class="highlight-red">This Place is Real</span></h2>
+        <p class="char-desc">Channel your inner Hokage. The Naruto zone is built for dreamers who never give up. Ramen? Check. Fire? Absolutely. Dattebayo!</p>
+        <div class="char-drinks">
+          <span class="drink-tag">🍜 Hokage Ramen – ₹199</span>
+          <span class="drink-tag">🌪️ Soul Reaper Noodles – ₹219</span>
+        </div>
+      </div>
+      <div class="char-visual naruto-visual">
+        <div class="power-circle naruto-circle"></div>
+        <svg class="char-svg" viewBox="0 0 300 400" xmlns="http://www.w3.org/2000/svg" aria-label="Ninja themed decoration">
+          <defs>
+            <radialGradient id="narutoGrad" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#ff4400" stop-opacity="0.9"/>
+              <stop offset="100%" stop-color="#ff8800" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <ellipse cx="150" cy="200" rx="130" ry="160" fill="url(#narutoGrad)"/>
+          <!-- Rasengan spiral -->
+          <circle cx="150" cy="150" r="55" fill="none" stroke="#ff6600" stroke-width="4" opacity="0.8" stroke-dasharray="15 5"/>
+          <circle cx="150" cy="150" r="75" fill="none" stroke="#ff8800" stroke-width="2" opacity="0.6" stroke-dasharray="10 8"/>
+          <!-- Whisker marks -->
+          <line x1="100" y1="160" x2="140" y2="155" stroke="#ff4400" stroke-width="3" opacity="0.9"/>
+          <line x1="100" y1="170" x2="140" y2="167" stroke="#ff4400" stroke-width="3" opacity="0.9"/>
+          <line x1="160" y1="155" x2="200" y2="160" stroke="#ff4400" stroke-width="3" opacity="0.9"/>
+          <line x1="160" y1="167" x2="200" y2="170" stroke="#ff4400" stroke-width="3" opacity="0.9"/>
+          <text x="150" y="350" text-anchor="middle" fill="#ff6600" font-size="22" font-family="Bebas Neue" opacity="0.8">DATTEBAYO!</text>
+        </svg>
+      </div>
+    </div>
+
+    <!-- ICHIGO SECTION -->
+    <div class="char-section char-ichigo-section" id="ichigo-section">
+      <div class="char-bg-art ichigo-art"></div>
+      <div class="aura-field ichigo-aura"></div>
+      <div class="char-visual ichigo-visual">
+        <div class="power-circle ichigo-circle"></div>
+        <svg class="char-svg" viewBox="0 0 300 400" xmlns="http://www.w3.org/2000/svg" aria-label="Soul reaper themed decoration">
+          <defs>
+            <radialGradient id="ichigoGrad" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#8b00ff" stop-opacity="0.9"/>
+              <stop offset="100%" stop-color="#4b0082" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <ellipse cx="150" cy="200" rx="130" ry="160" fill="url(#ichigoGrad)"/>
+          <!-- Zanpakuto blade -->
+          <rect x="145" y="50" width="10" height="220" rx="3" fill="#cc00ff" opacity="0.8"/>
+          <polygon points="150,30 140,50 160,50" fill="#aa00ee" opacity="0.9"/>
+          <rect x="120" y="200" width="60" height="8" rx="2" fill="#7700bb" opacity="0.9"/>
+          <!-- Spiritual pressure waves -->
+          <ellipse cx="150" cy="200" rx="100" ry="120" fill="none" stroke="#8b00ff" stroke-width="2" opacity="0.5" stroke-dasharray="20 10"/>
+          <ellipse cx="150" cy="200" rx="120" ry="140" fill="none" stroke="#6600cc" stroke-width="1" opacity="0.3"/>
+          <text x="150" y="360" text-anchor="middle" fill="#cc00ff" font-size="18" font-family="Bebas Neue" opacity="0.8">BANKAI!</text>
+        </svg>
+      </div>
+      <div class="char-content reveal-right">
+        <div class="char-symbol">⚔️</div>
+        <div class="char-tag">THE SOUL SOCIETY ZONE</div>
+        <h2 class="char-heading">Sip the Dark,<br><span class="highlight-purple">Feel the Power</span></h2>
+        <p class="char-desc">The Soul Reaper corner is for those who vibe in the dark. Purple ambient lighting, deep beats, and our Bankai Berry Blast. Release your spirit.</p>
+        <div class="char-drinks">
+          <span class="drink-tag">💜 Bankai Berry Blast – ₹169</span>
+          <span class="drink-tag">☕ Sharingan Cold Coffee – ₹149</span>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ===== MENU SECTION ===== -->
+  <section id="menu">
+    <div class="section-header">
+      <div class="section-tag">POWER LEVEL: MAXIMUM</div>
+      <h2 class="section-title">The <span class="glow-text">Battle Menu</span></h2>
+      <p class="section-sub">Fuel your inner warrior with flavors forged in the realm of legends</p>
+    </div>
+
+    <div class="menu-tabs">
+      <button class="menu-tab active" data-tab="specials">🔥 Shonen Specials</button>
+      <button class="menu-tab" data-tab="drinks">☕ Power-Up Drinks</button>
+      <button class="menu-tab" data-tab="desserts">🍰 Dessert Arc</button>
+    </div>
+
+    <!-- Shonen Specials -->
+    <div class="menu-grid active" id="tab-specials">
+      <div class="menu-card" data-reveal>
+        <div class="menu-card-inner">
+          <div class="menu-emoji">🍜</div>
+          <div class="menu-card-glow"></div>
+          <span class="menu-badge new">BESTSELLER</span>
+          <h3 class="menu-item-name">Hokage Ramen</h3>
+          <p class="menu-item-desc">Rich miso broth with bamboo shoots, soft-boiled egg, and shiitake mushrooms. Naruto approved.</p>
+          <div class="menu-footer">
+            <span class="menu-price">₹199</span>
+            <span class="menu-tag-small">Shonen Special</span>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card" data-reveal>
+        <div class="menu-card-inner">
+          <div class="menu-emoji">💪</div>
+          <div class="menu-card-glow"></div>
+          <h3 class="menu-item-name">Saiyan Protein Platter</h3>
+          <p class="menu-item-desc">For those training at 10x gravity. Grilled chicken, quinoa, avocado, and power-packed greens.</p>
+          <div class="menu-footer">
+            <span class="menu-price">₹299</span>
+            <span class="menu-tag-small">Goku's Fav</span>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card" data-reveal>
+        <div class="menu-card-inner">
+          <div class="menu-emoji">🍔</div>
+          <div class="menu-card-glow"></div>
+          <span class="menu-badge">SPICY</span>
+          <h3 class="menu-item-name">Pirate King Burger</h3>
+          <p class="menu-item-desc">A legendary double-patty smash burger with caramelized onion, smoky sauce, and jalapeños. Eat or be eaten.</p>
+          <div class="menu-footer">
+            <span class="menu-price">₹249</span>
+            <span class="menu-tag-small">Luffy's Pick</span>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card" data-reveal>
+        <div class="menu-card-inner">
+          <div class="menu-emoji">🍝</div>
+          <div class="menu-card-glow"></div>
+          <h3 class="menu-item-name">Soul Reaper Noodles</h3>
+          <p class="menu-item-desc">Dark broth noodles with charred tofu, black garlic oil, and shichimi pepper. As dark as bankai.</p>
+          <div class="menu-footer">
+            <span class="menu-price">₹219</span>
+            <span class="menu-tag-small">Ichigo's Zone</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Power-Up Drinks -->
+    <div class="menu-grid" id="tab-drinks">
+      <div class="menu-card" data-reveal>
+        <div class="menu-card-inner">
+          <div class="menu-emoji">❤️‍🔥</div>
+          <div class="menu-card-glow drink-glow-red"></div>
+          <span class="menu-badge">ICY HOT</span>
+          <h3 class="menu-item-name">Sharingan Cold Coffee</h3>
+          <p class="menu-item-desc">Triple-layered cold brew with hazelnut, dark chocolate swirl. The eye that sees all flavors.</p>
+          <div class="menu-footer">
+            <span class="menu-price">₹149</span>
+            <span class="menu-tag-small">Cold Brew</span>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card" data-reveal>
+        <div class="menu-card-inner">
+          <div class="menu-emoji">💜</div>
+          <div class="menu-card-glow drink-glow-purple"></div>
+          <span class="menu-badge new">POPULAR</span>
+          <h3 class="menu-item-name">Bankai Berry Blast</h3>
+          <p class="menu-item-desc">Mixed berry smoothie with butterfly pea flower, dragon fruit, and dark honey. Soul-releasing purple.</p>
+          <div class="menu-footer">
+            <span class="menu-price">₹169</span>
+            <span class="menu-tag-small">Ichigo's Soul</span>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card" data-reveal>
+        <div class="menu-card-inner">
+          <div class="menu-emoji">💙</div>
+          <div class="menu-card-glow drink-glow-blue"></div>
+          <h3 class="menu-item-name">Kamehameha Blue Mojito</h3>
+          <p class="menu-item-desc">Blue curacao mojito with mint, soda, and a spiraling energy swirl. FIRE your senses!</p>
+          <div class="menu-footer">
+            <span class="menu-price">₹159</span>
+            <span class="menu-tag-small">Goku's Ki</span>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card" data-reveal>
+        <div class="menu-card-inner">
+          <div class="menu-emoji">⚡</div>
+          <div class="menu-card-glow drink-glow-orange"></div>
+          <span class="menu-badge">POWER UP</span>
+          <h3 class="menu-item-name">Gear 5 Energy Shake</h3>
+          <p class="menu-item-desc">Banana, peanut butter, oats, protein powder, and caramel drizzle. Transform at every sip.</p>
+          <div class="menu-footer">
+            <span class="menu-price">₹189</span>
+            <span class="menu-tag-small">Luffy's Gear 5</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Dessert Arc -->
+    <div class="menu-grid" id="tab-desserts">
+      <div class="menu-card dessert-wide" data-reveal>
+        <div class="menu-card-inner">
+          <div class="menu-emoji">🌋</div>
+          <div class="menu-card-glow drink-glow-red"></div>
+          <span class="menu-badge new">MUST TRY</span>
+          <h3 class="menu-item-name">Akatsuki Lava Cake</h3>
+          <p class="menu-item-desc">Midnight dark chocolate lava cake with a molten ruby centre. As explosive as a C0 detonation.</p>
+          <div class="menu-footer">
+            <span class="menu-price">₹179</span>
+            <span class="menu-tag-small">Villain's Arc</span>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card dessert-wide" data-reveal>
+        <div class="menu-card-inner">
+          <div class="menu-emoji">🧇</div>
+          <div class="menu-card-glow drink-glow-orange"></div>
+          <h3 class="menu-item-name">One Piece Chocolate Waffle</h3>
+          <p class="menu-item-desc">Crispy Belgian waffle with Grand Line cocoa sauce, seasonal fruit, and whipped cream – a true treasure.</p>
+          <div class="menu-footer">
+            <span class="menu-price">₹199</span>
+            <span class="menu-tag-small">Grand Line</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== DATE ZONE SECTION ===== -->
+  <section id="datezone">
+    <div class="datezone-bg"></div>
+    <div class="datezone-particles" id="datezone-particles"></div>
+    <div class="datezone-content">
+      <div class="datezone-left reveal-left">
+        <div class="section-tag" style="color:#c77dff">💑 ROMANCE ARC</div>
+        <h2 class="section-title">Perfect Spot for<br><span class="glow-text-purple">Anime Dates</span><br>in Durgapur</h2>
+        <p class="datezone-desc">Dim purple lighting. Soft lo-fi anime beats. Cozy couple booths draped in starlight curtains. Our Date Zone is where your love story begins – shoujo-style.</p>
+        <ul class="datezone-features">
+          <li>✨ Private couple booths with fairy lights</li>
+          <li>🎵 Curated anime soundtrack</li>
+          <li>📸 Instagrammable manga wall art</li>
+          <li>🌹 Couple menu with shared desserts</li>
+        </ul>
+        <a href="#contact" class="btn btn-purple">Book Date Zone</a>
+      </div>
+      <div class="datezone-right reveal-right">
+        <div class="date-card-grid">
+          <div class="date-visual-card card-main">
+            <div class="date-card-art main-art">
+              <div class="heart-pulse"></div>
+              <div class="moon-decoration"></div>
+              <svg viewBox="0 0 200 240" class="couple-svg" aria-label="Couple in anime cafe illustration">
+                <!-- Ambient glow -->
+                <ellipse cx="100" cy="220" rx="80" ry="20" fill="#7b2fff" opacity="0.3"/>
+                <!-- Table -->
+                <rect x="40" y="160" width="120" height="10" rx="5" fill="#3d2060" opacity="0.9"/>
+                <rect x="60" y="170" width="10" height="40" fill="#2d1050"/>
+                <rect x="130" y="170" width="10" height="40" fill="#2d1050"/>
+                <!-- Cups -->
+                <rect x="75" y="140" width="20" height="22" rx="3" fill="#220040" opacity="0.9"/>
+                <rect x="105" y="140" width="20" height="22" rx="3" fill="#220040" opacity="0.9"/>
+                <path d="M75 140 Q85 135 95 140" fill="none" stroke="#c77dff" stroke-width="2"/>
+                <path d="M105 140 Q115 135 125 140" fill="none" stroke="#c77dff" stroke-width="2"/>
+                <!-- Person 1 -->
+                <circle cx="75" cy="100" r="25" fill="#ff9a9e" opacity="0.8"/>
+                <path d="M50 100 Q60 160 90 160" fill="#9b59b6" opacity="0.8"/>
+                <!-- Person 2 -->
+                <circle cx="125" cy="100" r="25" fill="#ffd89b" opacity="0.8"/>
+                <path d="M100 100 Q115 160 150 160" fill="#2c3e80" opacity="0.8"/>
+                <!-- Hearts -->
+                <text x="100" y="70" text-anchor="middle" font-size="18" fill="#ff69b4" opacity="0.9">♥</text>
+                <text x="80" y="55" text-anchor="middle" font-size="12" fill="#ff69b4" opacity="0.6">♥</text>
+                <text x="120" y="60" text-anchor="middle" font-size="10" fill="#ff69b4" opacity="0.5">♥</text>
+                <!-- Stars -->
+                <text x="40" y="80" font-size="10" fill="#ffe066" opacity="0.8">★</text>
+                <text x="155" y="85" font-size="10" fill="#ffe066" opacity="0.7">★</text>
+                <text x="30" y="120" font-size="8" fill="#ffe066" opacity="0.5">✦</text>
+                <text x="165" y="110" font-size="8" fill="#ffe066" opacity="0.5">✦</text>
+              </svg>
+            </div>
+            <div class="date-card-label">Couple's Booth</div>
+          </div>
+          <div class="date-visual-card card-side">
+            <div class="date-card-art side-art-1">
+              <div class="float-icon">🌸</div>
+              <p class="ambient-text">Lo-fi Anime Beats</p>
+            </div>
+            <div class="date-card-label">Ambient Zone</div>
+          </div>
+          <div class="date-visual-card card-side">
+            <div class="date-card-art side-art-2">
+              <div class="float-icon">📸</div>
+              <p class="ambient-text">Manga Wall Art</p>
+            </div>
+            <div class="date-card-label">Photo Corner</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== LOCATION SECTION ===== -->
+  <section id="location">
+    <div class="section-header">
+      <div class="section-tag">FIND US</div>
+      <h2 class="section-title">Our <span class="glow-text">Hideout</span></h2>
+    </div>
+    <div class="location-wrap">
+      <div class="location-card reveal-left">
+        <div class="location-icon">📍</div>
+        <h3 class="location-name">Cafe Sunadra</h3>
+        <p class="location-addr">Durgapur, West Bengal, India</p>
+        <div class="location-details">
+          <div class="loc-detail">
+            <span class="loc-icon">🕐</span>
+            <span>Open: 11 AM – 10 PM (Mon–Sun)</span>
+          </div>
+          <div class="loc-detail">
+            <span class="loc-icon">📧</span>
+            <span><a href="mailto:distintdark@gmail.com">distintdark@gmail.com</a></span>
+          </div>
+          <div class="loc-detail">
+            <span class="loc-icon">🌐</span>
+            <span>Durgapur, WB – 713201</span>
+          </div>
+        </div>
+        <div class="loc-badges">
+          <span class="loc-badge">🔥 Anime Zones</span>
+          <span class="loc-badge">☕ Premium Coffee</span>
+          <span class="loc-badge">💑 Date Zone</span>
+          <span class="loc-badge">📶 Free Wi-Fi</span>
+        </div>
+      </div>
+      <div class="map-wrap reveal-right">
+        <iframe
+          title="Cafe Sunadra Location Map"
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d117413.76388428267!2d87.24193649560547!3d23.550000000000004!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39f71e6d6d5c3c0d%3A0x5f1b6e80a7d6a6a6!2sDurgapur%2C%20West%20Bengal!5e0!3m2!1sen!2sin!4v1708900000000!5m2!1sen!2sin"
+          width="100%"
+          height="400"
+          style="border:0; border-radius:12px;"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section id="contact">
+    <div class="contact-bg-aura"></div>
+    <div class="section-header">
+      <div class="section-tag">JOIN THE GUILD</div>
+      <h2 class="section-title">Book a <span class="glow-text">Table</span></h2>
+      <p class="section-sub">Ready to power up? Drop us a message and we'll get back within the hour.</p>
+    </div>
+    <div class="contact-wrap">
+      <div class="contact-form-wrap reveal-left">
+        <form id="contact-form" novalidate>
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <div class="input-wrap">
+              <input type="text" id="name" name="name" placeholder="e.g. Naruto Uzumaki" autocomplete="name">
+              <div class="input-glow"></div>
+            </div>
+            <span class="form-error" id="name-error"></span>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <div class="input-wrap">
+              <input type="email" id="email" name="email" placeholder="your@email.com" autocomplete="email">
+              <div class="input-glow"></div>
+            </div>
+            <span class="form-error" id="email-error"></span>
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number (optional)</label>
+            <div class="input-wrap">
+              <input type="tel" id="phone" name="phone" placeholder="+91 98765 43210" autocomplete="tel">
+              <div class="input-glow"></div>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="message">Your Message</label>
+            <div class="input-wrap">
+              <textarea id="message" name="message" rows="5" placeholder="I want to book the Date Zone for 2 on Saturday..."></textarea>
+              <div class="input-glow"></div>
+            </div>
+            <span class="form-error" id="message-error"></span>
+          </div>
+          <button type="submit" class="btn btn-primary btn-submit">
+            <span class="btn-text">Send Message</span>
+            <span class="btn-loading" hidden>Sending...</span>
+            <div class="btn-glow"></div>
+          </button>
+        </form>
+        <div class="form-success" id="form-success" hidden>
+          <div class="success-icon">✅</div>
+          <h3>Message Sent!</h3>
+          <p>We'll reply to <span id="success-email"></span> soon. Get ready to power up!</p>
+        </div>
+      </div>
+      <div class="contact-info-wrap reveal-right">
+        <div class="contact-info-card">
+          <h3>Connect With Us</h3>
+          <div class="contact-info-item">
+            <span class="ci-icon">✉️</span>
+            <div>
+              <div class="ci-label">Email</div>
+              <a href="mailto:distintdark@gmail.com" class="ci-value">distintdark@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <span class="ci-icon">🕐</span>
+            <div>
+              <div class="ci-label">Hours</div>
+              <div class="ci-value">11 AM – 10 PM Daily</div>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <span class="ci-icon">📍</span>
+            <div>
+              <div class="ci-label">Location</div>
+              <div class="ci-value">Durgapur, West Bengal</div>
+            </div>
+          </div>
+        </div>
+        <div class="power-level-display">
+          <div class="pl-label">CURRENT POWER LEVEL</div>
+          <div class="pl-number" id="power-level-num">0</div>
+          <div class="pl-bar-wrap">
+            <div class="pl-bar"></div>
+          </div>
+          <div class="pl-caption">It's over 9000!</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer id="footer">
+    <div class="footer-energy-line"></div>
+    <div class="footer-content">
+      <div class="footer-logo">
+        <span class="logo-kanji lg">神</span>
+        <div>
+          <div class="footer-name">CAFE SUNADRA</div>
+          <div class="footer-tagline">Where Anime Battles Meet Coffee & Vibes</div>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="#hero">Home</a>
+        <a href="#characters">Characters</a>
+        <a href="#menu">Menu</a>
+        <a href="#datezone">Date Zone</a>
+        <a href="#location">Location</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-social">
+        <span class="social-label">Follow our story:</span>
+        <a href="#" class="social-btn" aria-label="Instagram">📸 Instagram</a>
+        <a href="#" class="social-btn" aria-label="YouTube">▶️ YouTube</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-copyright">© 2026 Cafe Sunadra | Powered by Anime Energy ⚡</div>
+      <div class="footer-made">Durgapur, West Bengal, India</div>
+    </div>
+    <div class="footer-particles"></div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
